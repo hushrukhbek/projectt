@@ -1,0 +1,254 @@
+{
+  "sklearn_version": "1.9.1",
+  "n_rows_file": 4898,
+  "n_duplicates": 937,
+  "n_samples": 3961,
+  "n_features": 11,
+  "n_good": 825,
+  "main": {
+    "kNN": {
+      "accuracy": 0.8133669609079445,
+      "balanced_accuracy": 0.6743920092646207,
+      "precision": 0.5669291338582677,
+      "recall": 0.43636363636363634,
+      "f1": 0.4931506849315068,
+      "tn": 573,
+      "fp": 55,
+      "fn": 93,
+      "tp": 72,
+      "cv_f1": 0.499578383431877,
+      "best_params": {
+        "n_neighbors": 5
+      },
+      "train_accuracy": 0.8787878787878788
+    },
+    "Decision tree": {
+      "accuracy": 0.7906683480453972,
+      "balanced_accuracy": 0.646656050955414,
+      "precision": 0.49624060150375937,
+      "recall": 0.4,
+      "f1": 0.4429530201342282,
+      "tn": 561,
+      "fp": 67,
+      "fn": 99,
+      "tp": 66,
+      "cv_f1": 0.47627242996358976,
+      "best_params": {
+        "max_depth": 8
+      },
+      "train_accuracy": 0.8863636363636364
+    },
+    "Logistic regression": {
+      "accuracy": 0.8259773013871374,
+      "balanced_accuracy": 0.6555442964678633,
+      "precision": 0.6451612903225806,
+      "recall": 0.36363636363636365,
+      "f1": 0.46511627906976744,
+      "tn": 595,
+      "fp": 33,
+      "fn": 105,
+      "tp": 60,
+      "cv_f1": 0.3990002981287975,
+      "best_params": {
+        "C": 10
+      },
+      "train_accuracy": 0.8071338383838383
+    }
+  },
+  "unscaled": {
+    "kNN": {
+      "accuracy": 0.7364438839848676,
+      "balanced_accuracy": 0.6101862574792511,
+      "precision": 0.3735632183908046,
+      "recall": 0.3939393939393939,
+      "f1": 0.3834808259587021,
+      "tn": 519,
+      "fp": 109,
+      "fn": 100,
+      "tp": 65,
+      "cv_f1": 0.3265370158377298,
+      "best_params": {
+        "n_neighbors": 1
+      },
+      "train_accuracy": 1.0
+    },
+    "Decision tree": {
+      "accuracy": 0.7894073139974779,
+      "balanced_accuracy": 0.643625747925111,
+      "precision": 0.49242424242424243,
+      "recall": 0.3939393939393939,
+      "f1": 0.4377104377104377,
+      "tn": 561,
+      "fp": 67,
+      "fn": 100,
+      "tp": 65,
+      "cv_f1": 0.4799995111136416,
+      "best_params": {
+        "max_depth": 8
+      },
+      "train_accuracy": 0.8863636363636364
+    },
+    "Logistic regression": {
+      "accuracy": 0.8272383354350568,
+      "balanced_accuracy": 0.6585745994981663,
+      "precision": 0.648936170212766,
+      "recall": 0.3696969696969697,
+      "f1": 0.47104247104247104,
+      "tn": 595,
+      "fp": 33,
+      "fn": 104,
+      "tp": 61,
+      "cv_f1": 0.39000822652777944,
+      "best_params": {
+        "C": 30
+      },
+      "train_accuracy": 0.8077651515151515
+    }
+  },
+  "n_train": 3168,
+  "n_test": 793,
+  "n_good_test": 165,
+  "baseline_accuracy": 0.7919293820933165,
+  "with_duplicates": {
+    "kNN": {
+      "accuracy": 0.8765306122448979,
+      "balanced_accuracy": 0.8204844732704403,
+      "precision": 0.7116279069767442,
+      "recall": 0.7216981132075472,
+      "f1": 0.7166276346604216,
+      "tn": 706,
+      "fp": 62,
+      "fn": 59,
+      "tp": 153,
+      "cv_f1": 0.6205543319935707,
+      "best_params": {
+        "n_neighbors": 1
+      },
+      "train_accuracy": 1.0
+    },
+    "Decision tree": {
+      "accuracy": 0.8316326530612245,
+      "balanced_accuracy": 0.7747641509433962,
+      "precision": 0.5983263598326359,
+      "recall": 0.6745283018867925,
+      "f1": 0.6341463414634146,
+      "tn": 672,
+      "fp": 96,
+      "fn": 69,
+      "tp": 143,
+      "cv_f1": 0.5773095466657615,
+      "best_params": {
+        "max_depth": null
+      },
+      "train_accuracy": 1.0
+    },
+    "Logistic regression": {
+      "accuracy": 0.8051020408163265,
+      "balanced_accuracy": 0.6195337067610063,
+      "precision": 0.6019417475728155,
+      "recall": 0.29245283018867924,
+      "f1": 0.39365079365079364,
+      "tn": 727,
+      "fp": 41,
+      "fn": 150,
+      "tp": 62,
+      "cv_f1": 0.38872510994509024,
+      "best_params": {
+        "C": 3
+      },
+      "train_accuracy": 0.8004083716181726
+    }
+  },
+  "test_rows_also_in_training": 0.2979591836734694,
+  "repeated": {
+    "kNN": {
+      "accuracy_mean": 0.7994955863808323,
+      "accuracy_std": 0.013898097992558445,
+      "accuracy_min": 0.7742749054224464,
+      "accuracy_max": 0.8284993694829761,
+      "recall_mean": 0.4898989898989899,
+      "recall_std": 0.042253142223416584,
+      "recall_min": 0.4,
+      "recall_max": 0.5696969696969697,
+      "f1_mean": 0.503800697115617,
+      "f1_std": 0.025993663441104917,
+      "f1_min": 0.4492307692307692,
+      "f1_max": 0.5611940298507463,
+      "best_or_tied": 28
+    },
+    "Decision tree": {
+      "accuracy_mean": 0.776754939050021,
+      "accuracy_std": 0.021691944263711026,
+      "accuracy_min": 0.7377049180327869,
+      "accuracy_max": 0.8234552332912989,
+      "recall_mean": 0.39979797979797976,
+      "recall_std": 0.06809279635480389,
+      "recall_min": 0.21818181818181817,
+      "recall_max": 0.4909090909090909,
+      "f1_mean": 0.4247184681343068,
+      "f1_std": 0.04104631831379618,
+      "f1_min": 0.32558139534883723,
+      "f1_max": 0.48502994011976047,
+      "best_or_tied": 1
+    },
+    "Logistic regression": {
+      "accuracy_mean": 0.8102984447246742,
+      "accuracy_std": 0.009847286328567509,
+      "accuracy_min": 0.7868852459016393,
+      "accuracy_max": 0.8284993694829761,
+      "recall_mean": 0.3096969696969697,
+      "recall_std": 0.03087738520421185,
+      "recall_min": 0.23636363636363636,
+      "recall_max": 0.3939393939393939,
+      "f1_mean": 0.40411657859929895,
+      "f1_std": 0.033479139989290474,
+      "f1_min": 0.3157894736842105,
+      "f1_max": 0.48872180451127817,
+      "best_or_tied": 1
+    }
+  },
+  "importance": {
+    "kNN": [
+      [
+        "alcohol",
+        0.17008362154900844
+      ],
+      [
+        "density",
+        0.06168575086407579
+      ],
+      [
+        "pH",
+        0.04715746931059576
+      ]
+    ],
+    "Decision tree": [
+      [
+        "alcohol",
+        0.15941971343240716
+      ],
+      [
+        "density",
+        0.046938995295347986
+      ],
+      [
+        "pH",
+        0.04265353548211674
+      ]
+    ],
+    "Logistic regression": [
+      [
+        "density",
+        0.25477433775943437
+      ],
+      [
+        "alcohol",
+        0.1858438580156522
+      ],
+      [
+        "pH",
+        0.06274671953796274
+      ]
+    ]
+  }
+}
